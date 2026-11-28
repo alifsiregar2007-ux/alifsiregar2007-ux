@@ -1,16 +1,31 @@
-## Hi there 👋
+# Halo, saya Mhd Alif Rofiansyah Siregar 👋
 
-<!--
-**alifsiregar2007-ux/alifsiregar2007-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Tentang Saya
+Saya adalah mahasiswa D3 Rekayasa Perangkat Lunak Aplikasi yang sedang mempelajari pengembangan perangkat lunak.
 
-Here are some ideas to get you started:
+Saya tertarik pada:
+- Web Development
+- Backend Development
+- Database Management
+- Software Engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- PHP
+- Laravel
+- MySQL / PostgreSQL
+- MongoDB
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+
+## Proyek Pilihan
+- Kantin FIT
+- Proyek Praktikum Laravel
+- Proyek Praktikum MongoDB
+
+## Tujuan
+Mengembangkan kemampuan pemrograman dan membangun proyek perangkat lunak yang bermanfaat.
+
+## Kontak
+- LinkedIn: https://www.linkedin.com/in/mhd-alif-rofiansyah-siregar-b080b538b?utm_source=share_via&utm_content=profile&utm_medium=member_android
